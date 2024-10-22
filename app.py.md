@@ -1,1 +1,1 @@
-super_nim
+[super](super_nim)
